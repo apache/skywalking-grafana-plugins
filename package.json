@@ -80,6 +80,7 @@
     "prismjs": "1.30.0",
     "qs": "6.17.1",
     "underscore": "1.13.8",
+    "papaparse": "5.7.1",
     "uplot": "1.6.31",
     "**/mocha/serialize-javascript": "6.0.2"
   }
